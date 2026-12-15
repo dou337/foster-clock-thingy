@@ -1,0 +1,132 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", sans-serif;
+}
+
+body {
+  background-color: #eaf4fc; /* Light baby blue */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  color: #6b528a;
+}
+
+/* Boxy Top Header */
+.top-header {
+  width: 100%;
+  background-color: #f6effc; /* Light pastel lavender */
+  border-bottom: 2px solid #d5c2eb;
+  padding: 16px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.top-header h1 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #6b528a;
+}
+
+/* Main section below the header */
+.main-content {
+  width: 100%;
+  padding: 28px 16px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Boxy Container */
+.box {
+  background-color: #fff5fa; /* Very light pastel pink */
+  border: 2px solid #e6c6da;
+  padding: 24px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+canvas#clock {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.digital-display {
+  font-size: 2rem;
+  font-weight: bold;
+  font-variant-numeric: tabular-nums;
+  background-color: #f6effc;
+  color: #6b528a;
+  border: 2px solid #d5c2eb;
+  padding: 6px 20px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Boxy Starter Buttons */
+button {
+  font-size: 0.95rem;
+  font-weight: bold;
+  padding: 8px 18px;
+  border: 2px solid #cbb4e3;
+  color: #5c4378;
+  cursor: pointer;
+}
+
+button:active {
+  background-color: #e3d2f5;
+}
+
+/* 5 Minute Button */
+.preset-btn {
+  background-color: #e3f2fd;
+  border-color: #b8daf5;
+}
+
+.preset-btn.active {
+  background-color: #fce4ef;
+  border-color: #e6b8cf;
+}
+
+/* Start, Pause, and Reset Buttons */
+#startBtn {
+  background-color: #ebe0fa;
+}
+#startBtn:hover {
+  background-color: #dfd0f5;
+}
+
+#pauseBtn {
+  background-color: #e1f0fc;
+}
+#pauseBtn:hover {
+  background-color: #d0e7fa;
+}
+
+#resetBtn {
+  background-color: #fce4ef;
+}
+#resetBtn:hover {
+  background-color: #f7d2e4;
+}
+
+#confettiCanvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 999;
+}
