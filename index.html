@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Website Title</title>
+</head>
+<body>
+  <h1>hi foster I am trying my hardest-gali</h1>
+  <p>trying to code the stopwatch this is my first type!!</p>
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>5 Min Pastel Clock</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="confettiCanvas"></canvas>
+
+  <!-- Top Header Area -->
+  <header class="top-header">
+    <div class="row">
+      <button class="preset-btn active" data-minutes="5">5 Min Clock</button>
+    </div>
+  </header>
+
+  <!-- Main Clock Area Below Header -->
+  <main class="main-content">
+    <div class="box">
+      <canvas id="clock" width="460" height="460"></canvas>
+
+      <div class="digital-display" id="digitalReadout">05:00.000</div>
+
+      <div class="row">
+        <button id="startBtn">Start</button>
+        <button id="pauseBtn">Pause</button>
+        <button id="resetBtn">Reset</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
